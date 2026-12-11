@@ -1,8 +1,20 @@
-# Subactor agent instructions (auth-lifecycle)
+# AGENTS.md
 
-HOME vs ADOPT: this pack is `HOME wellmanifest`, `shape domain_pack`
-(authentication / membership-binding standard). It does **not** HOME product
-offers or runtime services. Runtime portals ADOPT profile ids from this pack.
+<!-- wellmanifest:source-links:v1 -->
+## Managed standard sources
 
-Closed vocabulary: `HOME` wellmanifest|subactor|semcod;
-`SHAPE` domain_pack|runtime_service|both; `ADOPT` wellmanifest/<pack>.
+- Repository: `wellmanifest/auth-lifecycle`
+- Local adoption manifest: [.governance/manifest.json](.governance/manifest.json)
+- Host contract: [.governance/agent-hosts.json](.governance/agent-hosts.json)
+
+<!-- end wellmanifest:source-links:v1 -->
+
+This repository follows the `wellmanifest/new-project` policy-as-code standard.
+Fail-closed. Do not write code until this contract is followed.
+
+1. Read `AGENTS.md` and `.governance/manifest.json`.
+2. Allocate tickets only through `./project/new-ticket.sh`. Never commit on `main` or a dirty primary checkout.
+3. Work in a canonical worktree v5 (`.worktrees/ticket-NNN--slug`).
+4. Stay inside that ticket's `intent.json` `allowedPaths`.
+5. Put every final result in the owning repository through its ticket: reports and analyses under `docs/` per `wellmanifest/docs`, error runbooks under `errors/` per `wellmanifest/logs`, and runtime leases under `.subactor/leases/`. Never leave outputs or state only in `~/.local/state`, `/tmp`, or scratchpads.
+6. Run `./project/governance-check.sh` before claiming done.
