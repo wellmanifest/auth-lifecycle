@@ -1,0 +1,20 @@
+{
+  "schema": "wellmanifest.new-project/intent/v1",
+  "ticket": "ticket-006",
+  "summary": "Pin dsl-manifest.json to a wellmanifest/dsl revision it conforms to",
+  "placement": {
+    "home": "wellmanifest",
+    "shape": "domain_pack",
+    "runtimeOwner": null,
+    "adopt": [
+      "wellmanifest/auth-lifecycle"
+    ]
+  },
+  "allowedPaths": [
+    "dsl-manifest.json",
+    "project/ticket-006/**"
+  ],
+  "goal": {
+    "outcome": "The manifest passes the schema revision that it names and the current checker."
+  }
+}
